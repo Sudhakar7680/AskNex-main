@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="AskNex - AI Chatbot powered by Gemini API. Get instant answers and seamless voice interaction. Built by Rishav Kumar." />
+  <meta name="keywords" content="AskNex, AI Chatbot, Gemini API, Google AI, OpenAI, voice chatbot, smart assistant, virtual assistant, chatbot project, AI chatbot for website, ask questions to AI, chatbot with voice, AI web app, Rishav Kumar, AI developer, chatbot UI, conversational AI" />
+  <meta name="author" content="Kohir Sudhakar" />
+
+  <!-- Open Graph Meta Tags (for social sharing) -->
+  <meta property="og:title" content="AskNex - Next Gen AI Chat" />
+  <meta property="og:description" content="An intelligent AI-powered chatbot built with Gemini API and voice support. Try it now!" />
+  <meta property="og:image" content="img/asknex.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ask-nex.netlify.app/" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="./assests/ai.png" type="image/png" />
+
+  <!-- Title -->
+  <title>AskNex - Next Gen AI Chat</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+
+<body>
+<header class="navbar">
+  <div class="navbar-left">
+    <a href="index.html"><h1>AskNex</h1></a>
+  </div>
+
+  <div class="navbar-center">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="chat.html">Chat</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="navbar-right">
+    <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+  </div>
+</header>
+
+
+<main>
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Meet <span>AskNex</span></h1>
+      <p>Your next-gen AI assistant, built for speed, smartness, and style.</p>
+      <button class="cta" id="startChatBtn">Start Chatting</button>
+
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="features" id="features">
+    <h2 class="section-title">Why AskNex?</h2>
+    <div class="feature-grid">
+      <div class="card animate">🧠 <h3>Smart Replies</h3><p>Instant, intelligent answers to any question.</p></div>
+      <div class="card animate">🎙️ <h3>Voice Input</h3><p>Talk instead of typing — it's fast and natural.</p></div>
+      <div class="card animate">🌐 <h3>Multilingual</h3><p>Supports multiple languages for global access.</p></div>
+      <div class="card animate">⚡ <h3>Prompt Tips</h3><p>Get suggested prompts to start your conversation.</p></div>
+    </div>
+  </section>
+
+<section class="chat-section" id="chat">
+  <h2 class="section-title">Try AskNex</h2>
+  <div class="chat-box animate" id="chatBox">
+    <div class="chat-message ai">👾 Hello! I'm AskNex. How can I assist you today?</div>
+    <div class="chat-message user">🙋‍♂️ What's the weather in Delhi?</div>
+    <div class="chat-message ai">👾 It's currently 34°C and sunny in Delhi.</div>
+  </div>
+  <form id="chatForm" class="chat-input-area">
+    <input type="text" id="userInput" placeholder="Type your message..." required />
+    <button type="submit">Send</button>
+  </form>
+</section>
+</main>
+
+  <footer>
+    <p>© 2025 AskNex. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
